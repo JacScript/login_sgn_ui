@@ -12,7 +12,7 @@ import 'custom_theme/elevated_button_theme.dart';
 class HAppTheme{
   HAppTheme._();
 
-
+/// Light Theme
   static ThemeData lightTheme = ThemeData(
     useMaterial3: true,
     fontFamily: 'Poppins',
@@ -28,6 +28,8 @@ class HAppTheme{
     outlinedButtonTheme: HOutlinedButtonTheme.lightOutlinedButtonTheme,
     inputDecorationTheme: HTextFormFieldTheme.lightInputDecorationTheme,
   );
+
+ /// Dark Theme
   static ThemeData darkTheme = ThemeData(
     useMaterial3: true,
     fontFamily: 'Poppins',
